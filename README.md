@@ -7,3 +7,7 @@ Interactive Python &amp; Streamlit web app for uploading CSV datasets, filtering
 - Automatically parses `Date` columns and cleans `$` and `,` from financial columns (`Open`, `High`, `Low`, `Close`, `Volume`)
 built with
 - Python, Streamlit, Pandas, Matplotlib, Plotly
+
+- `streamlit3.py` - Main app. Upload CSVs, toggle the data preview and graph, pick chart types (area, bar, line, scatter), and resize with sliders. Automatically cleans `$` signs and dates.
+- `streamlit1.py` - Earlier version kept here because it has the column/value data filter.
+- `python4.py` - Script for converting stock CSVs into compressed `.parquet.gzip` files.
